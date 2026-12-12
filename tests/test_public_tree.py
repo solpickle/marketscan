@@ -39,13 +39,15 @@ class PublicResearchTests(unittest.TestCase):
     def test_reader_gate_session_and_standalone_iframe_contract(self):
         app = (ROOT / "assets/js/app.js").read_text(encoding="utf-8")
         index = (ROOT / "index.html").read_text(encoding="utf-8")
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
         css = (ROOT / "assets/css/layout.css").read_text(encoding="utf-8")
         self.assertIn("sessionStorage.setItem(SESSION_KEY", app)
         self.assertIn("sessionStorage.removeItem(SESSION_KEY)", app)
         self.assertIn("Back to Library", app)
         self.assertIn("sandbox', 'allow-scripts allow-popups allow-forms", app)
         self.assertNotIn("allow-same-origin", app)
-        self.assertIn("public files", index)
+        self.assertNotIn("public files", index)
+        self.assertIn("public files", readme)
         self.assertIn("reading-mode", css)
 
 
