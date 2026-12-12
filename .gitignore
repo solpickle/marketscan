@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+playwright-report/
+test-results/
+# Private source material must live outside this repository.
+private_inputs/
+*.plaintext.html
+*.research.md
+*.private.csv
+.env
+.env.*
+credentials.json
+secrets.json

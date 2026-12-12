@@ -1,0 +1,8 @@
+{
+  "name": "marketscan-browser-checks",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}
