@@ -21,6 +21,7 @@ class PublicResearchTests(unittest.TestCase):
         reports = {path.relative_to(ROOT).as_posix() for path in (ROOT / "reports").glob("*.html")}
         self.assertEqual(refs, reports)
         self.assertEqual(len({row["id"] for row in registry["reports"]}), len(registry["reports"]))
+        self.assertFalse(any("Synthetic" in row.get("tags", []) for row in registry["reports"]))
 
     def test_validator_finds_duplicate_ids_missing_files_and_broken_links(self):
         with tempfile.TemporaryDirectory() as directory:
