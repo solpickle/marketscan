@@ -44,7 +44,7 @@ try {
   await page.getByLabel('Category').selectOption({ label: 'Industry note' });
   assert.equal(await page.locator('.report-card').count(), 1, 'category filter');
   await page.getByLabel('Category').selectOption('');
-  await page.getByLabel('Tag').selectOption({ label: 'Cash flow' });
+  await page.getByLabel('Tag').selectOption({ label: 'Thesis evolution' });
   assert.equal(await page.locator('.report-card').count(), 1, 'tag filter');
   await page.getByLabel('Tag').selectOption('');
 
