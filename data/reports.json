@@ -2,63 +2,6 @@
   "version": 1,
   "reports": [
     {
-      "id": "demo-aster-2026-10",
-      "title": "Fictional: Aster Glassworks",
-      "researchDate": "2026-10-18",
-      "publicationDate": "2026-10-20",
-      "category": "Industry note",
-      "tags": [
-        "Synthetic",
-        "Demand"
-      ],
-      "companies": [
-        "Aster Glassworks"
-      ],
-      "description": "A fictional example of an industry note with an SVG chart and sortable table.",
-      "relatedReportIds": [
-        "demo-river-2026-11"
-      ],
-      "contentRef": "reports/2026-10-18-fictional-aster-glassworks.html"
-    },
-    {
-      "id": "demo-river-2026-11",
-      "title": "Fictional: Riverstone Robotics",
-      "researchDate": "2026-11-07",
-      "publicationDate": "2026-11-08",
-      "category": "Quarterly review",
-      "tags": [
-        "Synthetic",
-        "Cash flow"
-      ],
-      "companies": [
-        "Riverstone Robotics"
-      ],
-      "description": "A different report layout demonstrating responsive metrics, search and filtering.",
-      "relatedReportIds": [
-        "demo-aster-2026-10",
-        "demo-cobalt-2026-12"
-      ],
-      "contentRef": "reports/2026-11-07-fictional-riverstone-robotics.html"
-    },
-    {
-      "id": "demo-cobalt-2026-12",
-      "title": "Fictional: Cobalt Orchard thesis journal",
-      "researchDate": "2026-12-01",
-      "category": "Thesis journal",
-      "tags": [
-        "Synthetic",
-        "Thesis evolution"
-      ],
-      "companies": [
-        "Cobalt Orchard"
-      ],
-      "description": "A fictional dated thesis journal with a different editorial layout and expandable notes.",
-      "relatedReportIds": [
-        "demo-river-2026-11"
-      ],
-      "contentRef": "reports/2026-12-01-fictional-cobalt-orchard.html"
-    },
-    {
       "id": "cheetah-v1-round2-2026-12-10",
       "title": "Cheetah_v1 — Connecting the dots (Round 2)",
       "researchDate": "2026-12-10",
