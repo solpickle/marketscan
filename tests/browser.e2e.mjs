@@ -25,13 +25,13 @@ try {
   page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
   const base = `http://127.0.0.1:${server.address().port}`;
   await page.goto(base);
-  await page.locator('#passphrase').fill('not-the-demo-passcode');
+  await page.locator('#passphrase').fill('wrong-passcode');
   await page.locator('#unlock-form button').click();
   await page.locator('#unlock-error:not([hidden])').waitFor();
   assert.equal(await page.locator('#dashboard').isVisible(), false, 'wrong password keeps the library hidden');
 
   const unlock = async () => {
-    await page.locator('#passphrase').fill('marketscan-demo');
+    await page.locator('#passphrase').fill('4321');
     await page.locator('#unlock-form button').click();
     await page.locator('#article-list .report-card').first().waitFor();
   };
@@ -41,10 +41,10 @@ try {
   await page.locator('#search-input').fill('Amic Forging');
   assert.equal(await page.locator('.report-card').count(), 1, 'search indexes all report companies');
   await page.locator('#search-input').fill('');
-  await page.getByLabel('Category').selectOption({ label: 'Quarterly review' });
+  await page.getByLabel('Category').selectOption({ label: 'Watchlist Research' });
   assert.equal(await page.locator('.report-card').count(), 1, 'category filter');
   await page.getByLabel('Category').selectOption('');
-  await page.getByLabel('Tag').selectOption({ label: 'Q2 FY27' });
+  await page.getByLabel('Tag').selectOption({ label: 'Sector Rotation' });
   assert.equal(await page.locator('.report-card').count(), 1, 'tag filter');
   await page.getByLabel('Tag').selectOption('');
 
@@ -94,7 +94,7 @@ try {
   assert.equal(await page.evaluate(() => sessionStorage.getItem('marketscanUnlocked')), null, 'Lock clears the session flag');
 
   const direct = await browser.newPage();
-  await direct.goto(`${base}/reports/2026-12-10-cheetah-v1-round2-connecting-the-dots.html`);
+  await direct.goto(`${base}/reports/2026-12-10-cheetah-round2.html`);
   await direct.locator('h1').waitFor();
   assert.match(await direct.locator('body').innerText(), /Cheetah_v1/);
   await direct.close();
