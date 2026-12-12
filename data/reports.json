@@ -53,6 +53,27 @@
       ],
       "description": "Fundamental validation of 33 shortlisted Indian listed companies, connecting structural demand, niche business capabilities, management execution, operating margins, cash-flow quality, valuation and technical trends.",
       "contentRef": "reports/2026-12-10-cheetah-round2.html"
+    },
+    {
+      "id": "2026-12-12-sansera-investment-thesis",
+      "title": "Sansera Engineering: A Bigger Fish in an Expanding Pond",
+      "researchDate": "2026-12-12",
+      "publicationDate": "2026-12-12",
+      "category": "Company Research",
+      "tags": [
+        "Sansera",
+        "Automotive",
+        "Aerospace",
+        "Defence",
+        "Semiconductor",
+        "Valuation",
+        "Technical Analysis"
+      ],
+      "companies": [
+        "Sansera Engineering"
+      ],
+      "description": "Investment thesis on Sansera Engineering’s expansion from automotive precision components into aerospace, defence and semiconductor value capture, covering demand runway, financial performance, management guidance, valuation, technical trend and monitoring risks.",
+      "contentRef": "reports/2026-12-12-sansera-investment-thesis.html"
     }
   ]
 }
