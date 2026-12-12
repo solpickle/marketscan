@@ -36,7 +36,8 @@ try {
     await page.locator('#article-list .report-card').first().waitFor();
   };
   await unlock();
-  assert.equal(await page.locator('.report-card').count(), 3);
+  const registry = await (await page.request.get(`${base}/data/reports.json`)).json();
+  assert.equal(await page.locator('.report-card').count(), registry.reports.length);
   await page.locator('#search-input').fill('robotics');
   assert.equal(await page.locator('.report-card').count(), 1, 'search by company or theme');
   await page.locator('#search-input').fill('');
