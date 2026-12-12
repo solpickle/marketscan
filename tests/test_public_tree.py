@@ -47,7 +47,7 @@ class PublicResearchTests(unittest.TestCase):
         self.assertIn("sandbox', 'allow-scripts allow-popups allow-forms", app)
         self.assertNotIn("allow-same-origin", app)
         self.assertNotIn("public files", index)
-        self.assertIn("public files", readme)
+        self.assertIn("without unlocking the website", readme)
         self.assertIn("reading-mode", css)
 
 
