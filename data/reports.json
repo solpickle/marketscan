@@ -2,16 +2,19 @@
   "version": 1,
   "reports": [
     {
-      "id": "cheetah-v1-round2-2026-12-10",
-      "title": "Cheetah_v1 — Connecting the dots (Round 2)",
+      "id": "2026-12-10-cheetah-round2",
+      "title": "Cheetah_v1 — Round 2: Connecting the Dots",
       "researchDate": "2026-12-10",
       "publicationDate": "2026-12-12",
-      "category": "Quarterly review",
+      "category": "Watchlist Research",
       "tags": [
-        "Cheetah_v1",
-        "Q2 FY27",
-        "Fundamentals",
-        "Cash flow"
+        "Cheetah",
+        "Fundamental Analysis",
+        "Technical Analysis",
+        "Management Guidance",
+        "Sector Rotation",
+        "Cash Flow",
+        "ROCE"
       ],
       "companies": [
         "Krishna Defence",
@@ -48,8 +51,8 @@
         "Vinyas",
         "Amic Forging"
       ],
-      "description": "Round-two research snapshot connecting macro-to-micro themes with financial and technical checks across 33 companies. Preliminary validation, not investment advice.",
-      "contentRef": "reports/2026-12-10-cheetah-v1-round2-connecting-the-dots.html"
+      "description": "Fundamental validation of 33 shortlisted Indian listed companies, connecting structural demand, niche business capabilities, management execution, operating margins, cash-flow quality, valuation and technical trends.",
+      "contentRef": "reports/2026-12-10-cheetah-round2.html"
     }
   ]
 }

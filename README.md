@@ -4,7 +4,7 @@ MarketScan is a lightweight, visual investment research journal and external kno
 
 ## Privacy model
 
-The website asks for a simple site passcode (`marketscan-demo`) and remembers the unlocked state for the current browser session. This is only a casual interface deterrent. The passcode is visible in the public application code, and the plaintext registry and report URLs can be opened directly from GitHub Pages or the repository without unlocking the website. Do not reuse a personal or important password.
+The website asks for a simple site passcode (`4321`) and remembers the unlocked state for the current browser session. This is only a casual interface deterrent. The passcode is visible in the public application code, and the plaintext registry and report URLs can be opened directly from GitHub Pages or the repository without unlocking the website. Do not reuse a personal or important password.
 
 Never publish credentials, personal portfolio details, account information, private identifiers or confidential financial information. Treat every file in this public repository as public.
 
@@ -12,7 +12,7 @@ Never publish credentials, personal portfolio details, account information, priv
 
 `data/reports.json` lists report titles, dates, companies, categories, tags and related report IDs. Each `contentRef` points directly to a standalone HTML file under `reports/`. Agents can read both the registry and reports directly; the website passcode is not needed for repository access.
 
-To serve the site locally, run `python -m http.server 8080` at the repository root and open `http://localhost:8080`. The passcode is `marketscan-demo` and is intentionally disposable.
+To serve the site locally, run `python -m http.server 8080` at the repository root and open `http://localhost:8080`. The passcode is `4321` and is intentionally disposable.
 
 ## Add and publish a report
 

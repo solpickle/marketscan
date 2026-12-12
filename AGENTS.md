@@ -16,7 +16,7 @@ Repository content is intentionally accessible to authorized agents without a we
 4. Append a new entry to `data/reports.json`. Use a unique stable `id`, report `title`, ISO `researchDate`, matching `contentRef`, and optional `publicationDate`, `category`, `tags`, `companies`, `description` and `relatedReportIds`.
 5. Run `python tools/validate_public.py --staged` and `python -m unittest discover -s tests -v`. Push the branch and update the existing PR for review. Never rewrite older report files to fold in new facts.
 
-No password or encryption operation is required to read, create or publish research. The public website uses `marketscan-demo` only as a casual interface gate; it does not protect the underlying GitHub files or direct report URLs. Do not reuse a personal or important password.
+No password or encryption operation is required to read, create or publish research. The public website uses `4321` only as a casual interface gate; it does not protect the underlying GitHub files or direct report URLs. Do not reuse a personal or important password.
 
 ## Content and privacy rules
 
