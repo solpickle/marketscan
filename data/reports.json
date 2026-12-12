@@ -57,6 +57,28 @@
         "demo-river-2026-11"
       ],
       "contentRef": "reports/2026-12-01-fictional-cobalt-orchard.html"
+    },
+    {
+      "id": "cheetah-v1-round2-2026-12-10",
+      "title": "Cheetah_v1 — Connecting the dots (Round 2)",
+      "researchDate": "2026-12-10",
+      "publicationDate": "2026-12-12",
+      "category": "Quarterly review",
+      "tags": [
+        "Cheetah_v1",
+        "Q2 FY27",
+        "Fundamentals",
+        "Cash flow"
+      ],
+      "companies": [
+        "Onward Technologies",
+        "Krishna Defence",
+        "Sakar Healthcare",
+        "Macpower CNC",
+        "Aeroflex"
+      ],
+      "description": "Round-two research snapshot connecting macro-to-micro themes with financial and technical checks across 33 companies. Preliminary validation, not investment advice.",
+      "contentRef": "reports/2026-12-10-cheetah-v1-round2-connecting-the-dots.html"
     }
   ]
 }
